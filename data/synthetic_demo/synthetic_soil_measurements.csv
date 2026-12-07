@@ -1,0 +1,97 @@
+region_name,measurement_date,environmental_medium,parameter_name,measurement_value,unit,monitoring_station,source_reference
+India,2025-01-01,soil,Lead (Pb) Concentration,38.561,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-01-16,soil,Lead (Pb) Concentration,30.326,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-01-31,soil,Lead (Pb) Concentration,37.247,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-02-15,soil,Lead (Pb) Concentration,44.881,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-03-02,soil,Lead (Pb) Concentration,29.538,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-03-17,soil,Lead (Pb) Concentration,36.658,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-04-01,soil,Lead (Pb) Concentration,44.661,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-04-16,soil,Lead (Pb) Concentration,35.281,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-05-01,soil,Lead (Pb) Concentration,34.271,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-05-16,soil,Lead (Pb) Concentration,45.563,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-05-31,soil,Lead (Pb) Concentration,36.01,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-06-15,soil,Lead (Pb) Concentration,45.179,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-06-30,soil,Lead (Pb) Concentration,40.788,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-07-15,soil,Lead (Pb) Concentration,35.772,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-07-30,soil,Lead (Pb) Concentration,41.118,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-08-14,soil,Lead (Pb) Concentration,40.083,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-08-29,soil,Lead (Pb) Concentration,44.636,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-09-13,soil,Lead (Pb) Concentration,34.436,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-09-28,soil,Lead (Pb) Concentration,38.268,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-10-13,soil,Lead (Pb) Concentration,37.6,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-10-28,soil,Lead (Pb) Concentration,42.577,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-11-12,soil,Lead (Pb) Concentration,31.336,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-11-27,soil,Lead (Pb) Concentration,44.61,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+India,2025-12-12,soil,Lead (Pb) Concentration,41.031,mg/kg,IND-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-01-01,soil,Lead (Pb) Concentration,13.44,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-01-16,soil,Lead (Pb) Concentration,29.854,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-01-31,soil,Lead (Pb) Concentration,36.522,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-02-15,soil,Lead (Pb) Concentration,28.512,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-03-02,soil,Lead (Pb) Concentration,31.275,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-03-17,soil,Lead (Pb) Concentration,22.555,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-04-01,soil,Lead (Pb) Concentration,11.2,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-04-16,soil,Lead (Pb) Concentration,10.013,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-05-01,soil,Lead (Pb) Concentration,23.658,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-05-16,soil,Lead (Pb) Concentration,18.152,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-05-31,soil,Lead (Pb) Concentration,16.055,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-06-15,soil,Lead (Pb) Concentration,21.592,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-06-30,soil,Lead (Pb) Concentration,26.001,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-07-15,soil,Lead (Pb) Concentration,12.557,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-07-30,soil,Lead (Pb) Concentration,19.082,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-08-14,soil,Lead (Pb) Concentration,31.814,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-08-29,soil,Lead (Pb) Concentration,15.011,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-09-13,soil,Lead (Pb) Concentration,27.653,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-09-28,soil,Lead (Pb) Concentration,18.849,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-10-13,soil,Lead (Pb) Concentration,25.548,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-10-28,soil,Lead (Pb) Concentration,29.133,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-11-12,soil,Lead (Pb) Concentration,26.818,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-11-27,soil,Lead (Pb) Concentration,27.91,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+United States,2025-12-12,soil,Lead (Pb) Concentration,14.515,mg/kg,UNI-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-01-01,soil,Lead (Pb) Concentration,26.239,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-01-16,soil,Lead (Pb) Concentration,13.457,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-01-31,soil,Lead (Pb) Concentration,20.687,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-02-15,soil,Lead (Pb) Concentration,20.679,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-03-02,soil,Lead (Pb) Concentration,22.153,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-03-17,soil,Lead (Pb) Concentration,21.19,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-04-01,soil,Lead (Pb) Concentration,13.515,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-04-16,soil,Lead (Pb) Concentration,10.226,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-05-01,soil,Lead (Pb) Concentration,24.67,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-05-16,soil,Lead (Pb) Concentration,20.208,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-05-31,soil,Lead (Pb) Concentration,26.471,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-06-15,soil,Lead (Pb) Concentration,18.709,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-06-30,soil,Lead (Pb) Concentration,9.866,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-07-15,soil,Lead (Pb) Concentration,25.28,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-07-30,soil,Lead (Pb) Concentration,16.593,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-08-14,soil,Lead (Pb) Concentration,21.223,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-08-29,soil,Lead (Pb) Concentration,14.792,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-09-13,soil,Lead (Pb) Concentration,29.688,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-09-28,soil,Lead (Pb) Concentration,13.302,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-10-13,soil,Lead (Pb) Concentration,16.807,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-10-28,soil,Lead (Pb) Concentration,19.698,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-11-12,soil,Lead (Pb) Concentration,11.901,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-11-27,soil,Lead (Pb) Concentration,21.148,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Germany,2025-12-12,soil,Lead (Pb) Concentration,29.477,mg/kg,GER-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-01-01,soil,Lead (Pb) Concentration,48.812,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-01-16,soil,Lead (Pb) Concentration,54.568,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-01-31,soil,Lead (Pb) Concentration,34.129,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-02-15,soil,Lead (Pb) Concentration,51.747,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-03-02,soil,Lead (Pb) Concentration,49.965,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-03-17,soil,Lead (Pb) Concentration,46.68,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-04-01,soil,Lead (Pb) Concentration,59.029,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-04-16,soil,Lead (Pb) Concentration,49.879,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-05-01,soil,Lead (Pb) Concentration,50.846,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-05-16,soil,Lead (Pb) Concentration,49.548,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-05-31,soil,Lead (Pb) Concentration,148.5,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-06-15,soil,Lead (Pb) Concentration,44.642,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-06-30,soil,Lead (Pb) Concentration,58.247,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-07-15,soil,Lead (Pb) Concentration,38.285,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-07-30,soil,Lead (Pb) Concentration,47.019,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-08-14,soil,Lead (Pb) Concentration,49.402,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-08-29,soil,Lead (Pb) Concentration,63.334,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-09-13,soil,Lead (Pb) Concentration,56.996,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-09-28,soil,Lead (Pb) Concentration,48.378,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-10-13,soil,Lead (Pb) Concentration,60.479,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-10-28,soil,Lead (Pb) Concentration,47.187,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-11-12,soil,Lead (Pb) Concentration,58.559,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-11-27,soil,Lead (Pb) Concentration,43.167,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo
+Nigeria,2025-12-12,soil,Lead (Pb) Concentration,58.976,mg/kg,NIG-SOIL-01,EcoCircuit Synthetic Soil Monitoring Demo

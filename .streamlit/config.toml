@@ -1,13 +1,9 @@
 [theme]
-base = "light"
-primaryColor = "#245C43"
-backgroundColor = "#F7F8F4"
-secondaryBackgroundColor = "#EEF1EA"
-textColor = "#202923"
+primaryColor = "#2D6A4F"
+backgroundColor = "#F8F9F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2933"
 font = "sans serif"
 
 [server]
 headless = true
-enableCORS = false
-enableXsrfProtection = false
-maxUploadSize = 50

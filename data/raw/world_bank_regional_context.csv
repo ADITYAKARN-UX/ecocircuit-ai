@@ -1,0 +1,55 @@
+iso3_code,country_name,year,indicator_id,indicator_name,value
+AUS,Australia,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.4866955653765
+AUS,Australia,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.3343268253813
+AUS,Australia,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.2353407632761
+AUS,Australia,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.2713470458985
+AUS,Australia,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.3019647888406
+AUS,Australia,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.2267680845925
+BRA,Brazil,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.6159710235763
+BRA,Brazil,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.349556243881
+BRA,Brazil,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),87.1360781715439
+BRA,Brazil,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),86.9112186503004
+BRA,Brazil,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),86.6797991084296
+BRA,Brazil,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),86.4420719945072
+CHN,China,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),65.5301448035523
+CHN,China,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),65.2176361083984
+CHN,China,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),64.721076965332
+CHN,China,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),63.5234230266258
+CHN,China,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),62.7099151611328
+CHN,China,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),61.5001983642578
+DEU,Germany,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),81.9034366692129
+DEU,Germany,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),81.7867852780995
+DEU,Germany,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),81.6325870653934
+DEU,Germany,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),81.4700055002738
+DEU,Germany,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),81.3053991689039
+DEU,Germany,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),81.1423036204018
+GBR,United Kingdom,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),83.1601932891335
+GBR,United Kingdom,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),83.0753982997505
+GBR,United Kingdom,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),82.9886431523641
+GBR,United Kingdom,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),82.9000015258789
+GBR,United Kingdom,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),82.6699420738913
+GBR,United Kingdom,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),82.4465657551295
+IND,India,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),35.0676918424186
+IND,India,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),34.7555673994206
+IND,India,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),34.4425517181304
+IND,India,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),34.1286726088333
+IND,India,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),33.8139578818147
+IND,India,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),33.4984353473598
+JPN,Japan,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),92.0826903891473
+JPN,Japan,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),91.9776532428406
+JPN,Japan,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),91.8741049279527
+JPN,Japan,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),91.7809926267889
+JPN,Japan,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),91.7164207898107
+JPN,Japan,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),91.6377318609728
+NGA,Nigeria,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),62.1746763155343
+NGA,Nigeria,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),61.3727650622225
+NGA,Nigeria,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),60.5698545383604
+NGA,Nigeria,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),59.7659654848781
+NGA,Nigeria,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),58.9611186427056
+NGA,Nigeria,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),58.1553347527729
+USA,United States,2023,SP.URB.TOTL.IN.ZS,Urban population (% of total population),80.071561119178
+USA,United States,2022,SP.URB.TOTL.IN.ZS,Urban population (% of total population),80.0324978239707
+USA,United States,2021,SP.URB.TOTL.IN.ZS,Urban population (% of total population),80.0074765140272
+USA,United States,2020,SP.URB.TOTL.IN.ZS,Urban population (% of total population),79.997451762548
+USA,United States,2019,SP.URB.TOTL.IN.ZS,Urban population (% of total population),80.1304793353594
+USA,United States,2018,SP.URB.TOTL.IN.ZS,Urban population (% of total population),80.2804567987377

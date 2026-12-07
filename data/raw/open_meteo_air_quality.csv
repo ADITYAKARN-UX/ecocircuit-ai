@@ -1,0 +1,161 @@
+region_name,measurement_date,environmental_medium,parameter_name,measurement_value,unit,monitoring_station,source_reference
+India,2026-11-30,air,PM2.5,158.7083,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-11-30,air,PM10,160.075,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-11-30,air,NO2,61.8917,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-11-30,air,SO2,62.7625,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-01,air,PM2.5,176.5208,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-01,air,PM10,177.95,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-01,air,NO2,57.9625,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-01,air,SO2,48.6875,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-02,air,PM2.5,174.4833,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-02,air,PM10,177.2417,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-02,air,NO2,64.7167,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-02,air,SO2,64.825,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-03,air,PM2.5,145.125,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-03,air,PM10,147.45,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-03,air,NO2,56.3583,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-03,air,SO2,61.5708,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-04,air,PM2.5,129.7625,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-04,air,PM10,130.8167,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-04,air,NO2,59.3542,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-04,air,SO2,55.5417,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-05,air,PM2.5,176.7417,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-05,air,PM10,177.8458,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-05,air,NO2,61.4583,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-05,air,SO2,73.3875,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-06,air,PM2.5,136.95,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-06,air,PM10,140.3875,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-06,air,NO2,26.7708,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-06,air,SO2,48.9917,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-07,air,PM2.5,62.325,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-07,air,PM10,65.3125,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-07,air,NO2,20.3625,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+India,2026-12-07,air,SO2,23.5042,ug/m3,Delhi-CPCB-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-11-30,air,PM2.5,2.725,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-11-30,air,PM10,2.7542,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-11-30,air,NO2,8.3083,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-11-30,air,SO2,0.9208,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-01,air,PM2.5,5.5667,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-01,air,PM10,6.4792,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-01,air,NO2,7.6542,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-01,air,SO2,1.3542,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-02,air,PM2.5,8.1167,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-02,air,PM10,10.4792,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-02,air,NO2,5.7875,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-02,air,SO2,1.3042,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-03,air,PM2.5,5.475,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-03,air,PM10,6.925,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-03,air,NO2,6.4125,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-03,air,SO2,1.3667,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-04,air,PM2.5,17.1667,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-04,air,PM10,21.3125,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-04,air,NO2,29.9375,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-04,air,SO2,1.5375,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-05,air,PM2.5,6.3625,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-05,air,PM10,7.6125,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-05,air,NO2,6.3333,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-05,air,SO2,1.4125,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-06,air,PM2.5,4.4958,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-06,air,PM10,5.6875,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-06,air,NO2,3.1,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-06,air,SO2,0.9083,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-07,air,PM2.5,1.8083,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-07,air,PM10,2.0333,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-07,air,NO2,3.7792,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+United States,2026-12-07,air,SO2,0.7375,ug/m3,Austin-EPA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-11-30,air,PM2.5,26.4417,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-11-30,air,PM10,34.7292,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-11-30,air,NO2,43.5167,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-11-30,air,SO2,5.1375,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-01,air,PM2.5,23.2,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-01,air,PM10,28.0125,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-01,air,NO2,40.8917,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-01,air,SO2,4.375,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-02,air,PM2.5,24.9542,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-02,air,PM10,29.0583,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-02,air,NO2,46.8667,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-02,air,SO2,5.0,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-03,air,PM2.5,28.8417,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-03,air,PM10,32.5875,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-03,air,NO2,44.3458,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-03,air,SO2,5.0833,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-04,air,PM2.5,23.5583,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-04,air,PM10,27.8,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-04,air,NO2,32.5958,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-04,air,SO2,3.1,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-05,air,PM2.5,21.5292,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-05,air,PM10,25.5042,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-05,air,NO2,24.45,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-05,air,SO2,2.6542,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-06,air,PM2.5,22.7208,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-06,air,PM10,26.8042,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-06,air,NO2,23.8292,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-06,air,SO2,3.0792,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-07,air,PM2.5,20.7708,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-07,air,PM10,24.35,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-07,air,NO2,34.6333,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Germany,2026-12-07,air,SO2,3.6042,ug/m3,Frankfurt-UBA-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-11-30,air,PM2.5,57.4167,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-11-30,air,PM10,57.9917,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-11-30,air,NO2,56.7375,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-11-30,air,SO2,71.0542,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-01,air,PM2.5,65.7583,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-01,air,PM10,67.3083,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-01,air,NO2,66.85,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-01,air,SO2,82.6333,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-02,air,PM2.5,43.5167,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-02,air,PM10,48.3583,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-02,air,NO2,63.2292,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-02,air,SO2,53.5292,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-03,air,PM2.5,23.9167,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-03,air,PM10,25.4333,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-03,air,NO2,43.4333,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-03,air,SO2,35.2542,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-04,air,PM2.5,48.1542,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-04,air,PM10,48.8458,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-04,air,NO2,52.0042,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-04,air,SO2,55.0333,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-05,air,PM2.5,52.3875,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-05,air,PM10,53.5,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-05,air,NO2,63.8458,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-05,air,SO2,80.4417,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-06,air,PM2.5,31.6,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-06,air,PM10,33.0083,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-06,air,NO2,63.7708,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-06,air,SO2,56.4542,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-07,air,PM2.5,19.0333,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-07,air,PM10,19.8875,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-07,air,NO2,52.5,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Japan,2026-12-07,air,SO2,33.2542,ug/m3,Tokyo-MOE-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-11-30,air,PM2.5,9.8375,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-11-30,air,PM10,10.4333,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-11-30,air,NO2,18.4625,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-11-30,air,SO2,8.5167,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-01,air,PM2.5,16.4667,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-01,air,PM10,16.7875,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-01,air,NO2,28.2458,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-01,air,SO2,9.4083,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-02,air,PM2.5,23.6417,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-02,air,PM10,23.9042,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-02,air,NO2,29.4667,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-02,air,SO2,7.6958,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-03,air,PM2.5,12.8458,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-03,air,PM10,14.4292,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-03,air,NO2,19.4833,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-03,air,SO2,6.0667,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-04,air,PM2.5,12.9333,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-04,air,PM10,16.7792,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-04,air,NO2,15.3208,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-04,air,SO2,6.7083,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-05,air,PM2.5,14.4292,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-05,air,PM10,17.2042,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-05,air,NO2,18.4708,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-05,air,SO2,9.3792,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-06,air,PM2.5,8.0375,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-06,air,PM10,8.2958,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-06,air,NO2,16.7458,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-06,air,SO2,7.2333,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-07,air,PM2.5,8.3917,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-07,air,PM10,8.7125,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-07,air,NO2,12.8833,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API
+Brazil,2026-12-07,air,SO2,4.4875,ug/m3,SaoPaulo-CETESB-Grid,Open-Meteo CAMS Air Quality API

@@ -1,0 +1,48 @@
+{
+  "acquired_at": "2026-12-07T08:57:53.093340+00:00",
+  "real_datasets": [
+    {
+      "dataset_name": "World Bank Urbanization & Regional Context (Open API)",
+      "publisher": "World Bank Group",
+      "source_url": "https://api.worldbank.org/v2/",
+      "license_information": "CC BY 4.0",
+      "data_period": "2018-2023",
+      "geographic_coverage": "9 Major Economies",
+      "synthetic_or_real": "real",
+      "status": "acquired",
+      "file_path": "C:\\Users\\ADITYA KARN\\OneDrive\\Desktop\\sql project\\data\\raw\\world_bank_regional_context.csv",
+      "error": null,
+      "row_count": 54
+    },
+    {
+      "dataset_name": "Open-Meteo Global Air Quality Observations",
+      "publisher": "Open-Meteo / Copernicus CAMS",
+      "source_url": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "license_information": "CC BY 4.0",
+      "data_period": "Recent 7 days",
+      "geographic_coverage": "India, USA, Germany, Japan, Brazil",
+      "synthetic_or_real": "real",
+      "status": "acquired",
+      "file_path": "C:\\Users\\ADITYA KARN\\OneDrive\\Desktop\\sql project\\data\\raw\\open_meteo_air_quality.csv",
+      "error": null,
+      "row_count": 160
+    },
+    {
+      "dataset_name": "USGS National Water Information System (NWIS) Measurements",
+      "publisher": "U.S. Geological Survey",
+      "source_url": "https://waterservices.usgs.gov/nwis/iv/",
+      "license_information": "Public Domain (US Government)",
+      "data_period": "Recent 7 days",
+      "geographic_coverage": "United States (Potomac & Colorado River Stations)",
+      "synthetic_or_real": "real",
+      "status": "unavailable",
+      "file_path": null,
+      "error": null
+    }
+  ],
+  "synthetic_demo_datasets": {
+    "ewaste": "C:\\Users\\ADITYA KARN\\OneDrive\\Desktop\\sql project\\data\\synthetic_demo\\synthetic_ewaste_records.csv",
+    "battery": "C:\\Users\\ADITYA KARN\\OneDrive\\Desktop\\sql project\\data\\synthetic_demo\\synthetic_battery_health.csv",
+    "soil": "C:\\Users\\ADITYA KARN\\OneDrive\\Desktop\\sql project\\data\\synthetic_demo\\synthetic_soil_measurements.csv"
+  }
+}
