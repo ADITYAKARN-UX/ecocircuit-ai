@@ -29,7 +29,7 @@ EXECUTION_ORDER = [
 
 def get_admin_psycopg_dsn() -> str:
     settings = get_settings()
-    if settings.database_url and not settings.pg_admin_password:
+    if settings.database_url:
         return settings.database_url
     return (
         f"host={settings.pg_host} port={settings.pg_port} "

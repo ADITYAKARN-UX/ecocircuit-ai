@@ -70,6 +70,10 @@ class DatabaseSettings(BaseSettings):
 
     def get_dsn(self, role: str = "readonly") -> str:
         """Return SQLAlchemy psycopg3 connection URL for the requested role."""
+        # Cloud priority: if DATABASE_URL is explicitly set, always use it
+        if self.database_url:
+            return self._normalize_url(self.database_url)
+
         if role == "admin":
             user, pwd = self.pg_admin_user, self.pg_admin_password
         elif role == "app":
@@ -78,10 +82,6 @@ class DatabaseSettings(BaseSettings):
             user, pwd = self.pg_readonly_user, self.pg_readonly_password
         else:
             raise ValueError(f"Unknown database role: {role}")
-
-        # Cloud fallback: if role password is empty and DATABASE_URL is provided
-        if not pwd and self.database_url:
-            return self._normalize_url(self.database_url)
 
         return (
             f"postgresql+psycopg://{user}:{pwd}@{self.pg_host}:{self.pg_port}"
