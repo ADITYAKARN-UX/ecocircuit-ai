@@ -6,6 +6,7 @@ via DATABASE_URL (Neon, Supabase, Render).
 """
 from functools import lru_cache
 import os
+import re
 from typing import Optional
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -62,11 +63,16 @@ class DatabaseSettings(BaseSettings):
     )
 
     def _normalize_url(self, url: str) -> str:
-        if url.startswith("postgres://"):
-            url = "postgresql+psycopg://" + url[len("postgres://"):]
-        elif url.startswith("postgresql://"):
-            url = "postgresql+psycopg://" + url[len("postgresql://"):]
-        return url
+        cleaned = url.strip().strip('"').strip("'")
+        # Handle accidental copy-paste of Neon's `psql 'postgresql://...'` CLI snippet
+        m = re.search(r"(postgres(?:ql)?(?:\+\w+)?://[^\s'\"]+)", cleaned)
+        if m:
+            cleaned = m.group(1)
+        if cleaned.startswith("postgres://"):
+            cleaned = "postgresql+psycopg://" + cleaned[len("postgres://"):]
+        elif cleaned.startswith("postgresql://"):
+            cleaned = "postgresql+psycopg://" + cleaned[len("postgresql://"):]
+        return cleaned
 
     def get_dsn(self, role: str = "readonly") -> str:
         """Return SQLAlchemy psycopg3 connection URL for the requested role."""
