@@ -23,7 +23,7 @@ python -m src.forecasting.train_models
 
 ### Step 3: Deploy on Streamlit Community Cloud
 1. Go to [https://share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-2. Click **New app** → Select repository `ADITYAKARN-UX/ecocircuit-ai`, branch `main`, main file `app.py`.
+2. Click **New app** → Select repository `ADITYAKARN-UX/ecocircuit-ai`, branch `main`, main file `streamlit_app.py`.
 3. Open **Advanced settings → Secrets** and paste:
    ```toml
    DATABASE_URL = "postgresql://user:pass@ep-xxx.aws.neon.tech/neondb?sslmode=require"
