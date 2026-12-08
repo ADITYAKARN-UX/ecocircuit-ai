@@ -64,11 +64,11 @@ else:
     c1, c2 = st.columns(2)
     with c1:
         fig = px.bar(eff_df, x="facility_name", y="recovery_efficiency_pct", color="recycling_method", barmode="group")
-        st.plotly_chart(style_plotly(fig, "Facility & Method Recovery Efficiency (%)"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig, "Facility & Method Recovery Efficiency (%)"), width="stretch")
     with c2:
         fig2 = px.bar(mat_df, x="material_name", y="estimated_recovery_value_usd", color="material_type")
-        st.plotly_chart(style_plotly(fig2, "Estimated Material Recovery Value (USD)"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig2, "Estimated Material Recovery Value (USD)"), width="stretch")
 
 st.subheader("Material Recovery Report")
-st.dataframe(mat_df, use_container_width=True, hide_index=True)
+st.dataframe(mat_df, width="stretch", hide_index=True)
 render_csv_download(mat_df, "material_recovery_report.csv")

@@ -172,13 +172,16 @@ with c1:
     if trend_df.empty:
         render_empty_state()
     else:
+        trend_plot = trend_df.copy()
+        trend_plot["Generated (kg)"] = trend_plot["Generated (kg)"].astype(float)
+        trend_plot["Recycled (kg)"] = trend_plot["Recycled (kg)"].astype(float)
         fig = px.area(
-            trend_df,
+            trend_plot,
             x="Year",
             y=["Generated (kg)", "Recycled (kg)"],
             color_discrete_sequence=["#1B4332", "#52B788"],
         )
-        st.plotly_chart(style_plotly(fig, "Annual E-Waste Generated vs Recycled (kg)"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig, "Annual E-Waste Generated vs Recycled (kg)"), width="stretch")
 
 cat_dist_df, _ = run_query_df(
     """
@@ -199,7 +202,7 @@ with c2:
             color="Recycling Rate (%)",
             color_continuous_scale="Greens",
         )
-        st.plotly_chart(style_plotly(fig2, "Which Product Categories Generate the Most E-Waste?"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig2, "Which Product Categories Generate the Most E-Waste?"), width="stretch")
 
 c3, c4 = st.columns(2)
 reg_df, _ = run_query_df(
@@ -213,18 +216,18 @@ reg_df, _ = run_query_df(
 with c3:
     if not reg_df.empty:
         fig3 = px.bar(reg_df, x="Region", y="Recycling Rate (%)", color="Recycling Rate (%)", color_continuous_scale="Greens")
-        st.plotly_chart(style_plotly(fig3, "Regional Recycling Efficiency (%)"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig3, "Regional Recycling Efficiency (%)"), width="stretch")
 
 lc_df, _ = run_query_df("SELECT lifecycle_status AS \"Status\", COUNT(*) AS \"Units\" FROM lifecycle.product_lifecycle GROUP BY lifecycle_status ORDER BY \"Units\" DESC;")
 with c4:
     if not lc_df.empty:
         fig4 = px.pie(lc_df, names="Status", values="Units", color_discrete_sequence=FOREST_PALETTE, hole=0.45)
-        st.plotly_chart(style_plotly(fig4, "Where Tracked Products Are in Their Lifecycle"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig4, "Where Tracked Products Are in Their Lifecycle"), width="stretch")
 
 with st.expander("Recent ETL & Data Pipeline Runs"):
     etl_df, _ = run_query_df(
         "SELECT pipeline_name, status, started_at, completed_at, rows_loaded, rows_rejected FROM audit.etl_runs ORDER BY etl_run_id DESC LIMIT 5;"
     )
-    st.dataframe(etl_df, use_container_width=True, hide_index=True)
+    st.dataframe(etl_df, width="stretch", hide_index=True)
 
 render_csv_download(trend_df, "ecocircuit_overview_ewaste_trend.csv")

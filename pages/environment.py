@@ -44,14 +44,14 @@ else:
     )
 
     fig = px.line(df, x="measurement_date", y="measurement_value", color="parameter_name", markers=True)
-    st.plotly_chart(style_plotly(fig, f"{medium.title()} Quality Measurements Over Time"), use_container_width=True)
+    st.plotly_chart(style_plotly(fig, f"{medium.title()} Quality Measurements Over Time"), width="stretch")
 
     outliers = df[df["is_statistical_outlier"] == True]
     if not outliers.empty:
         st.warning(f"Detected {len(outliers)} statistical outlier(s) (|Z-score| >= 2.5):")
-        st.dataframe(outliers, use_container_width=True, hide_index=True)
+        st.dataframe(outliers, width="stretch", hide_index=True)
 
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(df, width="stretch", hide_index=True)
     render_csv_download(df, f"environmental_{medium}_measurements.csv")
 
 st.divider()
@@ -65,4 +65,4 @@ hazards_df, _ = run_query_df(
     """,
     {"med": medium},
 )
-st.dataframe(hazards_df, use_container_width=True, hide_index=True)
+st.dataframe(hazards_df, width="stretch", hide_index=True)

@@ -42,5 +42,5 @@ else:
     )
     if not ew_fc_df.empty:
         fig = px.bar(ew_fc_df, x="region_name", y="predicted_ewaste_kg", color="forecast_year", barmode="group")
-        st.plotly_chart(style_plotly(fig, "Forecasted E-Waste Generation (2026-2028) with 95% CI"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig, "Forecasted E-Waste Generation (2026-2028) with 95% CI"), width="stretch")
         render_csv_download(ew_fc_df, "ewaste_forecasts_2026_2028.csv")

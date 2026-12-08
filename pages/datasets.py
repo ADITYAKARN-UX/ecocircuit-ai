@@ -22,5 +22,5 @@ else:
     st.markdown(
         "**Data Quality Score Formula:** `0.65 * (1 - missing_cells / total_cells) + 0.35 * (1 - duplicate_rows / total_rows) * 100`"
     )
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(df, width="stretch", hide_index=True)
     render_csv_download(df, "dataset_provenance_registry.csv")

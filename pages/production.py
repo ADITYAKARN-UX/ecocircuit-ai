@@ -33,9 +33,9 @@ else:
         barmode="group",
         color_discrete_sequence=["#74C69D", "#40916C", "#1B4332"],
     )
-    st.plotly_chart(style_plotly(fig, "Demand vs Usable Inventory vs Required Production"), use_container_width=True)
+    st.plotly_chart(style_plotly(fig, "Demand vs Usable Inventory vs Required Production"), width="stretch")
 
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(df, width="stretch", hide_index=True)
     render_csv_download(df, "smart_production_requirements.csv")
 
 with st.expander("Configure Category Safety-Stock & Circular Recovery Policy (Transactional Write)"):

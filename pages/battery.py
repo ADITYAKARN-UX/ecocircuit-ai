@@ -27,12 +27,12 @@ c1, c2 = st.columns(2)
 with c1:
     fig = px.scatter(df, x="charge_cycles", y="state_of_health_pct", color="failure_status",
                      color_discrete_sequence=["#2D6A4F", "#D97706", "#DC2626"])
-    st.plotly_chart(style_plotly(fig, "State of Health (%) vs Charge Cycles"), use_container_width=True)
+    st.plotly_chart(style_plotly(fig, "State of Health (%) vs Charge Cycles"), width="stretch")
 
 with c2:
     dist_df = df.groupby("failure_status", as_index=False).size()
     fig2 = px.pie(dist_df, names="failure_status", values="size", color_discrete_sequence=FOREST_PALETTE, hole=0.45)
-    st.plotly_chart(style_plotly(fig2, "Battery Failure Status Distribution"), use_container_width=True)
+    st.plotly_chart(style_plotly(fig2, "Battery Failure Status Distribution"), width="stretch")
 
-st.dataframe(df, use_container_width=True, hide_index=True)
+st.dataframe(df, width="stretch", hide_index=True)
 render_csv_download(df, "battery_health_analytics.csv")

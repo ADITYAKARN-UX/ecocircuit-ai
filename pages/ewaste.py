@@ -89,7 +89,9 @@ chart_df = df.rename(columns={
     "collected_kg": "Collected (kg)",
     "recycled_kg": "Recycled (kg)",
     "disposed_kg": "Disposed (kg)",
-})
+}).copy()
+for col in ["Collected (kg)", "Recycled (kg)", "Disposed (kg)"]:
+    chart_df[col] = chart_df[col].astype(float)
 fig = px.bar(
     chart_df,
     x="Year",
@@ -97,8 +99,8 @@ fig = px.bar(
     barmode="group",
     color_discrete_sequence=["#40916C", "#1B4332", "#9CA3AF"],
 )
-st.plotly_chart(style_plotly(fig, f"E-Waste Fate Over Time — {sel_reg}"), use_container_width=True)
+st.plotly_chart(style_plotly(fig, f"E-Waste Fate Over Time — {sel_reg}"), width="stretch")
 
 st.subheader("Annual Breakdown (with YoY Growth & 3-Year Rolling Average)")
-st.dataframe(df, use_container_width=True, hide_index=True)
+st.dataframe(df, width="stretch", hide_index=True)
 render_csv_download(df, "ewaste_annual_analytics.csv")

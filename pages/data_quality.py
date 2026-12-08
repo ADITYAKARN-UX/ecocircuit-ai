@@ -17,7 +17,7 @@ if runs_df.empty:
     render_empty_state("No ETL runs recorded yet.")
 else:
     st.subheader("ETL Execution History")
-    st.dataframe(runs_df, use_container_width=True, hide_index=True)
+    st.dataframe(runs_df, width="stretch", hide_index=True)
     render_csv_download(runs_df, "etl_execution_history.csv")
 
 st.subheader("Database Audit Trail (Trigger-Captured Changes)")
@@ -32,4 +32,4 @@ audit_df, _ = run_query_df(
 if audit_df.empty:
     st.info("No policy or master-table mutations logged yet.")
 else:
-    st.dataframe(audit_df, use_container_width=True, hide_index=True)
+    st.dataframe(audit_df, width="stretch", hide_index=True)

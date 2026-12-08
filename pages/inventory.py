@@ -55,7 +55,7 @@ chart_df["Available Stock"] = chart_df["Available Stock"].astype(float)
 chart_df["30-Day Forecasted Demand"] = chart_df["30-Day Forecasted Demand"].astype(float)
 fig = px.bar(chart_df, x="Product", y=["Available Stock", "30-Day Forecasted Demand"], barmode="group",
              color_discrete_sequence=["#2D6A4F", "#9CA3AF"])
-st.plotly_chart(style_plotly(fig, "Available Inventory vs 30-Day Forecasted Demand"), use_container_width=True)
+st.plotly_chart(style_plotly(fig, "Available Inventory vs 30-Day Forecasted Demand"), width="stretch")
 
-st.dataframe(inv_df, use_container_width=True, hide_index=True)
+st.dataframe(inv_df, width="stretch", hide_index=True)
 render_csv_download(inv_df, "inventory_demand_position.csv")

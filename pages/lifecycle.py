@@ -37,16 +37,19 @@ c1, c2 = st.columns(2)
 with c1:
     if not repairs_df.empty:
         fig = px.bar(repairs_df, x="category_name", y="total_repair_cost", color="avg_repair_cost", color_continuous_scale="Greens")
-        st.plotly_chart(style_plotly(fig, "Repair Cost by Product Category (USD)"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig, "Repair Cost by Product Category (USD)"), width="stretch")
     else:
         render_empty_state("No repair records for selected status.")
 
 with c2:
     if not summary_df.empty:
-        fig2 = px.bar(summary_df, x="product_name", y=["avg_actual_lifespan_months", "avg_ongoing_age_months"],
+        lc_plot = summary_df.copy()
+        lc_plot["avg_actual_lifespan_months"] = lc_plot["avg_actual_lifespan_months"].astype(float)
+        lc_plot["avg_ongoing_age_months"] = lc_plot["avg_ongoing_age_months"].astype(float)
+        fig2 = px.bar(lc_plot, x="product_name", y=["avg_actual_lifespan_months", "avg_ongoing_age_months"],
                       barmode="group", color_discrete_sequence=["#1B4332", "#74C69D"])
-        st.plotly_chart(style_plotly(fig2, "Actual Completed Lifespan vs Ongoing Active Age (Months)"), use_container_width=True)
+        st.plotly_chart(style_plotly(fig2, "Actual Completed Lifespan vs Ongoing Active Age (Months)"), width="stretch")
 
 st.subheader("Product Lifecycle & Repair Summary")
-st.dataframe(summary_df, use_container_width=True, hide_index=True)
+st.dataframe(summary_df, width="stretch", hide_index=True)
 render_csv_download(summary_df, "product_lifecycle_summary.csv")

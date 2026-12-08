@@ -31,7 +31,7 @@ with tab_curated:
         try:
             df, elapsed_ms = run_query_df(q_obj["sql"], role="readonly", enforce_timeout=True)
             st.success(f"Executed in {elapsed_ms} ms | Rows returned: {len(df)}")
-            st.dataframe(df, use_container_width=True, hide_index=True)
+            st.dataframe(df, width="stretch", hide_index=True)
             render_csv_download(df, f"{q_obj['id']}_result.csv")
         except Exception as exc:
             st.error(f"Query Execution Error: {exc}")
@@ -56,7 +56,7 @@ with tab_sandbox:
             try:
                 df, elapsed_ms = run_query_df(sanitized_sql, role="readonly", enforce_timeout=True)
                 st.success(f"Executed in {elapsed_ms} ms | Rows returned: {len(df)}")
-                st.dataframe(df, use_container_width=True, hide_index=True)
+                st.dataframe(df, width="stretch", hide_index=True)
                 render_csv_download(df, "sandbox_query_result.csv")
             except Exception as exc:
                 st.error(f"PostgreSQL Error: {exc}")
