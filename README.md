@@ -76,6 +76,3 @@ pytest -v
 streamlit run app.py
 ```
 
-## 10. CV-Ready Project Description
-> **EcoCircuit AI — SQL-First Circular Electronics & E-Waste Intelligence Platform**  
-> Architected an 8-schema PostgreSQL 16+ analytics warehouse and 13-page Streamlit BI platform tracking electronics lifecycles, e-waste recovery, battery degradation, and circular production optimization. Engineered 32+ production SQL queries (Recursive CTEs, Window Functions, Materialized Views, Stored Functions, Triggers, `EXPLAIN ANALYZE`), an idempotent staging-table ETL pipeline with data-quality scoring, role-based SQL Explorer security, Scikit-learn forecasting models persisted to PostgreSQL, and a full `pytest` verification suite.
