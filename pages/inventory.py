@@ -50,7 +50,9 @@ chart_df = inv_df.rename(columns={
     "product_name": "Product",
     "available_quantity": "Available Stock",
     "forecasted_demand_30d": "30-Day Forecasted Demand",
-})
+}).copy()
+chart_df["Available Stock"] = chart_df["Available Stock"].astype(float)
+chart_df["30-Day Forecasted Demand"] = chart_df["30-Day Forecasted Demand"].astype(float)
 fig = px.bar(chart_df, x="Product", y=["Available Stock", "30-Day Forecasted Demand"], barmode="group",
              color_discrete_sequence=["#2D6A4F", "#9CA3AF"])
 st.plotly_chart(style_plotly(fig, "Available Inventory vs 30-Day Forecasted Demand"), use_container_width=True)

@@ -23,8 +23,11 @@ else:
     with k3:
         render_kpi_card("Recovered Components", f"{df['recovered_usable_components'].sum():,.1f} eq. units", "Circular component reuse")
 
+    plot_df = df.copy()
+    for col in ["forecasted_demand", "usable_existing_inventory", "required_production"]:
+        plot_df[col] = plot_df[col].astype(float)
     fig = px.bar(
-        df,
+        plot_df,
         x="product_name",
         y=["forecasted_demand", "usable_existing_inventory", "required_production"],
         barmode="group",

@@ -4,6 +4,7 @@ Separates read-only explorer access from read-write application access.
 Compatible with both local Docker PostgreSQL and cloud poolers (Neon/Supabase/Render).
 """
 from contextlib import contextmanager
+from decimal import Decimal
 from typing import Any, Generator, Mapping, Optional
 import time
 import pandas as pd
@@ -59,7 +60,13 @@ def run_query_df(
         rows = result.fetchall()
         columns = list(result.keys())
     elapsed_ms = round((time.perf_counter() - start) * 1000.0, 2)
-    return pd.DataFrame(rows, columns=columns), elapsed_ms
+    df = pd.DataFrame(rows, columns=columns)
+    for col in df.columns:
+        if df[col].dtype == object:
+            non_null = df[col].dropna()
+            if not non_null.empty and isinstance(non_null.iloc[0], Decimal):
+                df[col] = df[col].astype(float)
+    return df, elapsed_ms
 
 
 def run_scalar(
