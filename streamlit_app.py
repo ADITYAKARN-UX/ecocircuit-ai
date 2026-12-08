@@ -11,7 +11,28 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from src.utilities.ui_theme import inject_custom_css, render_page_header
-from src.database.connection import test_connection
+from src.database.connection import run_scalar, test_connection
+
+
+def _ensure_database_initialized() -> None:
+    """Auto-initialize schemas, views, and ETL data on first cloud boot."""
+    exists = run_scalar(
+        """
+        SELECT EXISTS (
+            SELECT 1 FROM information_schema.views
+            WHERE table_schema = 'analytics' AND table_name = 'vw_total_ewaste'
+        );
+        """,
+        role="readonly",
+    )
+    if not exists:
+        with st.spinner("First-time setup: creating PostgreSQL schemas, views, and loading EcoCircuit datasets..."):
+            from src.database.init_db import initialize_database
+            from src.etl.etl_pipeline import run_etl
+
+            initialize_database()
+            run_etl()
+            st.success("Database initialized and populated successfully!")
 
 st.set_page_config(
     page_title="EcoCircuit AI | E-Waste & Circular Intelligence",
@@ -60,6 +81,8 @@ if not ok:
         """
     )
     st.stop()
+
+_ensure_database_initialized()
 
 pages = [
     st.Page("pages/overview.py", title="Executive Overview", icon="📊", default=True),

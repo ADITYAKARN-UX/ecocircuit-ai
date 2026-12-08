@@ -4,7 +4,7 @@ Uses PostgreSQL staging tables, duplicate detection, transactional writes,
 and provenance registration in audit.dataset_registry & audit.etl_runs.
 """
 from datetime import date, datetime, timedelta, timezone
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import json
 import uuid
 import numpy as np
@@ -488,6 +488,8 @@ def run_etl() -> dict:
             for ds in manifest.get("real_datasets", []):
                 if ds.get("status") == "acquired" and ds.get("file_path"):
                     fpath = Path(ds["file_path"])
+                    if not fpath.exists():
+                        fpath = RAW_DIR / PureWindowsPath(ds["file_path"]).name
                     df = pd.read_csv(fpath)
                     ds_id = upsert_dataset_registry(cur, ds, df)
                     if "air_quality" in fpath.name or "water_quality" in fpath.name:
@@ -553,6 +555,8 @@ def run_etl() -> dict:
             synth_paths = manifest.get("synthetic_demo_datasets", {})
             for key, meta in synth_meta.items():
                 fpath = Path(synth_paths[key])
+                if not fpath.exists():
+                    fpath = SYNTH_DIR / PureWindowsPath(synth_paths[key]).name
                 df = pd.read_csv(fpath)
                 ds_id = upsert_dataset_registry(cur, meta, df)
                 if key == "ewaste":
