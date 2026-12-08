@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 import psycopg
 
-from src.database.config import get_settings
+from src.database.init_db import get_admin_psycopg_dsn
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = PROJECT_ROOT / "data" / "raw"
@@ -466,12 +466,7 @@ def seed_operational_circular_data(cur, dataset_id: int) -> None:
 
 def run_etl() -> dict:
     """Execute full ETL pipeline and return summary."""
-    settings = get_settings()
-    conn_str = (
-        f"host={settings.pg_host} port={settings.pg_port} "
-        f"dbname={settings.pg_database} user={settings.pg_admin_user} "
-        f"password={settings.pg_admin_password}"
-    )
+    conn_str = get_admin_psycopg_dsn()
 
     manifest_path = RAW_DIR / "acquisition_manifest.json"
     if not manifest_path.exists():

@@ -1,17 +1,47 @@
 """
-Database configuration loader using Pydantic Settings and environment variables.
-Never hardcodes credentials in source code.
+Database configuration loader using Pydantic Settings, environment variables,
+and optional Streamlit Cloud secrets (st.secrets).
+Supports both local Docker PostgreSQL (role-separated) and cloud PostgreSQL
+via DATABASE_URL (Neon, Supabase, Render).
 """
 from functools import lru_cache
+import os
+from typing import Optional
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
-class DatabaseSettings(BaseSettings):
-    """PostgreSQL connection and security settings loaded from .env."""
+def _load_streamlit_secrets() -> None:
+    """Populate missing env vars from Streamlit Cloud st.secrets if available."""
+    try:
+        import streamlit as st
+        if hasattr(st, "secrets"):
+            for key in (
+                "DATABASE_URL",
+                "PG_HOST",
+                "PG_PORT",
+                "PG_DATABASE",
+                "PG_ADMIN_USER",
+                "PG_ADMIN_PASSWORD",
+                "PG_APP_USER",
+                "PG_APP_PASSWORD",
+                "PG_READONLY_USER",
+                "PG_READONLY_PASSWORD",
+                "PG_SSLMODE",
+            ):
+                if key in st.secrets and key not in os.environ:
+                    os.environ[key] = str(st.secrets[key])
+    except Exception:
+        pass
 
+
+class DatabaseSettings(BaseSettings):
+    """PostgreSQL connection and security settings loaded from .env / environment."""
+
+    database_url: Optional[str] = None
     pg_host: str = "localhost"
     pg_port: int = 5433
     pg_database: str = "ecocircuit_ai"
+    pg_sslmode: str = "prefer"
 
     pg_admin_user: str = "postgres"
     pg_admin_password: str = ""
@@ -31,6 +61,13 @@ class DatabaseSettings(BaseSettings):
         extra="ignore",
     )
 
+    def _normalize_url(self, url: str) -> str:
+        if url.startswith("postgres://"):
+            url = "postgresql+psycopg://" + url[len("postgres://"):]
+        elif url.startswith("postgresql://"):
+            url = "postgresql+psycopg://" + url[len("postgresql://"):]
+        return url
+
     def get_dsn(self, role: str = "readonly") -> str:
         """Return SQLAlchemy psycopg3 connection URL for the requested role."""
         if role == "admin":
@@ -42,9 +79,17 @@ class DatabaseSettings(BaseSettings):
         else:
             raise ValueError(f"Unknown database role: {role}")
 
-        return f"postgresql+psycopg://{user}:{pwd}@{self.pg_host}:{self.pg_port}/{self.pg_database}"
+        # Cloud fallback: if role password is empty and DATABASE_URL is provided
+        if not pwd and self.database_url:
+            return self._normalize_url(self.database_url)
+
+        return (
+            f"postgresql+psycopg://{user}:{pwd}@{self.pg_host}:{self.pg_port}"
+            f"/{self.pg_database}?sslmode={self.pg_sslmode}"
+        )
 
 
 @lru_cache(maxsize=1)
 def get_settings() -> DatabaseSettings:
+    _load_streamlit_secrets()
     return DatabaseSettings()

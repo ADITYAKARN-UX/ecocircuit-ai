@@ -1,6 +1,7 @@
 """
 Database initializer: executes all SQL schema, constraint, index, role,
 function, trigger, procedure, view, and seed files in deterministic order.
+Supports both local Docker PostgreSQL and cloud DATABASE_URL.
 """
 from pathlib import Path
 import psycopg
@@ -26,13 +27,20 @@ EXECUTION_ORDER = [
 ]
 
 
-def initialize_database() -> None:
+def get_admin_psycopg_dsn() -> str:
     settings = get_settings()
-    conn_str = (
+    if settings.database_url and not settings.pg_admin_password:
+        return settings.database_url
+    return (
         f"host={settings.pg_host} port={settings.pg_port} "
         f"dbname={settings.pg_database} user={settings.pg_admin_user} "
-        f"password={settings.pg_admin_password}"
+        f"password={settings.pg_admin_password} sslmode={settings.pg_sslmode}"
     )
+
+
+def initialize_database() -> None:
+    settings = get_settings()
+    conn_str = get_admin_psycopg_dsn()
 
     with psycopg.connect(conn_str, autocommit=True) as conn:
         with conn.cursor() as cur:
@@ -42,19 +50,22 @@ def initialize_database() -> None:
                 print(f"Executing {sql_file.relative_to(PROJECT_ROOT)} ...")
                 cur.execute(sql_file.read_text(encoding="utf-8"))
 
-            # Set role passwords from environment variables safely
-            if settings.pg_app_password:
-                cur.execute(
-                    sql.SQL("ALTER ROLE ecocircuit_app WITH PASSWORD {}").format(
-                        sql.Literal(settings.pg_app_password)
+            # Set role passwords from environment variables safely (skip if managed DB)
+            try:
+                if settings.pg_app_password:
+                    cur.execute(
+                        sql.SQL("ALTER ROLE ecocircuit_app WITH PASSWORD {}").format(
+                            sql.Literal(settings.pg_app_password)
+                        )
                     )
-                )
-            if settings.pg_readonly_password:
-                cur.execute(
-                    sql.SQL("ALTER ROLE ecocircuit_readonly WITH PASSWORD {}").format(
-                        sql.Literal(settings.pg_readonly_password)
+                if settings.pg_readonly_password:
+                    cur.execute(
+                        sql.SQL("ALTER ROLE ecocircuit_readonly WITH PASSWORD {}").format(
+                            sql.Literal(settings.pg_readonly_password)
+                        )
                     )
-                )
+            except psycopg.errors.InsufficientPrivilege:
+                print("Managed DB detected: skipping ALTER ROLE password assignment.")
 
     print("Database initialization completed successfully.")
 

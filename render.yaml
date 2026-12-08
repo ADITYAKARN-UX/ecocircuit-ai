@@ -1,0 +1,21 @@
+databases:
+  - name: ecocircuit-db
+    databaseName: ecocircuit_ai
+    plan: free
+
+services:
+  - type: web
+    name: ecocircuit-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ecocircuit-db
+          property: connectionString
+      - key: SQL_EXPLORER_TIMEOUT_MS
+        value: "5000"
+      - key: SQL_EXPLORER_MAX_ROWS
+        value: "500"

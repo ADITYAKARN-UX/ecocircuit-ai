@@ -1,6 +1,7 @@
 """
 Database connection pooling, parameterized query execution, and transaction helpers.
 Separates read-only explorer access from read-write application access.
+Compatible with both local Docker PostgreSQL and cloud poolers (Neon/Supabase/Render).
 """
 from contextlib import contextmanager
 from typing import Any, Generator, Mapping, Optional
@@ -8,7 +9,6 @@ import time
 import pandas as pd
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
-from sqlalchemy.orm import Session, sessionmaker
 
 from src.database.config import get_settings
 
@@ -20,17 +20,12 @@ def get_engine(role: str = "readonly") -> Engine:
     if role not in _ENGINES:
         settings = get_settings()
         dsn = settings.get_dsn(role=role)
-        connect_args = {}
-        if role == "readonly":
-            connect_args["options"] = f"-c statement_timeout={settings.sql_explorer_timeout_ms}"
-
         _ENGINES[role] = create_engine(
             dsn,
             pool_size=5,
             max_overflow=10,
             pool_pre_ping=True,
             pool_recycle=1800,
-            connect_args=connect_args,
         )
     return _ENGINES[role]
 
@@ -53,8 +48,11 @@ def run_query_df(
     Always uses bound parameters to prevent SQL injection.
     """
     engine = get_engine(role=role)
+    settings = get_settings()
     start = time.perf_counter()
     with engine.connect() as conn:
+        if role == "readonly":
+            conn.execute(text(f"SET statement_timeout = {int(settings.sql_explorer_timeout_ms)};"))
         result = conn.execute(text(sql), params or {})
         rows = result.fetchall()
         columns = list(result.keys())

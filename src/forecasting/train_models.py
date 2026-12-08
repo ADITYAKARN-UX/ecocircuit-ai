@@ -16,7 +16,7 @@ from sklearn.metrics import mean_absolute_error, root_mean_squared_error, r2_sco
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from src.database.config import get_settings
+from src.database.init_db import get_admin_psycopg_dsn
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MODELS_DIR = PROJECT_ROOT / "models"
@@ -24,12 +24,7 @@ MODELS_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def _conn_str() -> str:
-    s = get_settings()
-    return (
-        f"host={s.pg_host} port={s.pg_port} "
-        f"dbname={s.pg_database} user={s.pg_admin_user} "
-        f"password={s.pg_admin_password}"
-    )
+    return get_admin_psycopg_dsn()
 
 
 def _register_model(cur, payload: dict) -> int:
