@@ -43,6 +43,7 @@ def run_query_df(
     sql: str,
     params: Optional[Mapping[str, Any]] = None,
     role: str = "readonly",
+    enforce_timeout: bool = False,
 ) -> tuple[pd.DataFrame, float]:
     """
     Execute a parameterized SQL query and return (DataFrame, execution_time_ms).
@@ -52,7 +53,7 @@ def run_query_df(
     settings = get_settings()
     start = time.perf_counter()
     with engine.connect() as conn:
-        if role == "readonly":
+        if enforce_timeout:
             conn.execute(text(f"SET statement_timeout = {int(settings.sql_explorer_timeout_ms)};"))
         result = conn.execute(text(sql), params or {})
         rows = result.fetchall()

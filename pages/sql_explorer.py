@@ -29,7 +29,7 @@ with tab_curated:
 
     if st.button("Execute Curated Query", type="primary"):
         try:
-            df, elapsed_ms = run_query_df(q_obj["sql"], role="readonly")
+            df, elapsed_ms = run_query_df(q_obj["sql"], role="readonly", enforce_timeout=True)
             st.success(f"Executed in {elapsed_ms} ms | Rows returned: {len(df)}")
             st.dataframe(df, use_container_width=True, hide_index=True)
             render_csv_download(df, f"{q_obj['id']}_result.csv")
@@ -54,7 +54,7 @@ with tab_sandbox:
             st.error(f"Security Validation Blocked Query: {err}")
         else:
             try:
-                df, elapsed_ms = run_query_df(sanitized_sql, role="readonly")
+                df, elapsed_ms = run_query_df(sanitized_sql, role="readonly", enforce_timeout=True)
                 st.success(f"Executed in {elapsed_ms} ms | Rows returned: {len(df)}")
                 st.dataframe(df, use_container_width=True, hide_index=True)
                 render_csv_download(df, "sandbox_query_result.csv")
