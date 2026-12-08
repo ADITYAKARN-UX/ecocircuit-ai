@@ -1,4 +1,13 @@
-# Lean runtime dependencies for Vercel Serverless Python (stays under 250 MB limit).
-# For full local/Streamlit/ML setup, run: pip install -r requirements-full.txt
+# Core Database & ORM
 psycopg[binary]>=3.1.0
+SQLAlchemy>=2.0.0
 python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Data & Visualization (Streamlit Community Cloud & Local Dashboard)
+pandas>=2.2.0
+numpy>=1.26.0
+requests>=2.31.0
+streamlit>=1.40.0
+plotly>=5.20.0

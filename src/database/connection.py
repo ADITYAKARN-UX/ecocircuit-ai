@@ -26,6 +26,7 @@ def get_engine(role: str = "readonly") -> Engine:
             max_overflow=10,
             pool_pre_ping=True,
             pool_recycle=1800,
+            connect_args={"connect_timeout": 5},
         )
     return _ENGINES[role]
 

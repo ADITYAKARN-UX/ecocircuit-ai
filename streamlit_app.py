@@ -2,8 +2,15 @@
 EcoCircuit AI — Advanced SQL-First E-Waste Analytics & Intelligence Platform.
 Main Streamlit application entrypoint with 13-page multipage navigation.
 """
+import sys
+from pathlib import Path
 import streamlit as st
-from src.utilities.ui_theme import inject_custom_css
+
+ROOT_DIR = Path(__file__).resolve().parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from src.utilities.ui_theme import inject_custom_css, render_page_header
 from src.database.connection import test_connection
 
 st.set_page_config(
@@ -15,15 +22,44 @@ st.set_page_config(
 
 inject_custom_css()
 
+ok, msg = test_connection(role="readonly")
+
 with st.sidebar:
     st.markdown("## 🌿 EcoCircuit AI")
     st.caption("Predict Pollution. Optimize Production. Eliminate Avoidable E-Waste.")
-    ok, msg = test_connection(role="readonly")
     if ok:
-        st.success("PostgreSQL Connected (Read-Only Role)")
+        st.success("PostgreSQL Connected")
     else:
-        st.error(f"DB Connection Error: {msg}")
+        st.error("PostgreSQL Not Connected")
     st.divider()
+
+if not ok:
+    render_page_header(
+        "EcoCircuit AI — Database Setup Required",
+        "The Streamlit app is running, but it cannot reach a PostgreSQL database yet.",
+    )
+    st.error(f"Connection details: {msg}")
+    st.markdown(
+        """
+        ### How to Connect Your Cloud PostgreSQL Database (e.g., Neon)
+        1. Create a free PostgreSQL database at [neon.tech](https://neon.tech) and copy its connection string.
+        2. Initialize the schema, ETL data, and ML models from your terminal:
+           ```bash
+           export DATABASE_URL="postgresql://user:pass@ep-xxx.aws.neon.tech/neondb?sslmode=require"
+           python -m src.database.init_db
+           python -m src.etl.etl_pipeline
+           python -m src.forecasting.train_models
+           ```
+        3. In **Streamlit Community Cloud → Manage app → Settings → Secrets**, paste:
+           ```toml
+           DATABASE_URL = "postgresql://user:pass@ep-xxx.aws.neon.tech/neondb?sslmode=require"
+           SQL_EXPLORER_TIMEOUT_MS = "5000"
+           SQL_EXPLORER_MAX_ROWS = "500"
+           ```
+        4. Reboot the app.
+        """
+    )
+    st.stop()
 
 pages = [
     st.Page("pages/overview.py", title="Executive Overview", icon="📊", default=True),
